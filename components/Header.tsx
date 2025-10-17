@@ -17,6 +17,9 @@ export function Header() {
               TinyTrade
             </Link>
             <div className="hidden md:flex items-center space-x-6">
+              <Link href="/trades" className="text-gray-500 hover:text-white text-sm">
+                Trades
+              </Link>
               <Link href="/providers" className="text-gray-500 hover:text-white text-sm">
                 Providers
               </Link>
@@ -46,6 +49,9 @@ export function Header() {
 
         {mobileMenuOpen && (
           <div className="md:hidden mt-4 pb-4 space-y-2">
+            <Link href="/trades" className="block text-gray-500 hover:text-white py-2">
+              Trades
+            </Link>
             <Link href="/providers" className="block text-gray-500 hover:text-white py-2">
               Providers
             </Link>

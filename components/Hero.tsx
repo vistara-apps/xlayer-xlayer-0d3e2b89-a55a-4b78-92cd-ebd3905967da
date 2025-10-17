@@ -27,17 +27,17 @@ export function Hero() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="/providers"
+              href="/trades"
               className="inline-flex items-center px-8 py-4 bg-blue-500 text-white rounded-lg hover:bg-blue-600 shadow-lg font-semibold"
             >
-              Explore Providers
+              Explore Trades
               <ArrowRightIcon className="w-5 h-5 ml-2" />
             </Link>
             <Link
-              href="/become-provider"
+              href="/providers"
               className="inline-flex items-center px-8 py-4 bg-gray-900 text-white rounded-lg hover:bg-gray-800 border border-gray-800 font-semibold"
             >
-              Become a Provider
+              Browse Providers
             </Link>
           </div>
 
